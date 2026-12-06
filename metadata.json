@@ -1,0 +1,6 @@
+{
+  "name": "Multiverse Me",
+  "description": "Interactive Many-Worlds timeline architecture modeling life events, decision nodes, and branching alternate realities across status, career, family, and physical appearance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
